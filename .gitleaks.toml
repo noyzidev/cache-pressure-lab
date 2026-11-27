@@ -1,0 +1,7 @@
+title = "cache-pressure-lab"
+
+[allowlist]
+description = "Well-known local Compose credentials documented in .env.example"
+regexes = [
+  "postgres://app:app@",
+]

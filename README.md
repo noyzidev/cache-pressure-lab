@@ -1,4 +1,4 @@
-# cache-pressure-lab
+# Redis cache-pressure lab: TTL, SCAN cleanup, and a resumable job
 
 A small, production-shaped lab for a **Performance & Reliability Sprint**.
 
